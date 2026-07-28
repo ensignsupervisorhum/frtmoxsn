@@ -6,7 +6,7 @@ Professional collection of SEO resources, content optimization workflows, and pr
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://skroc.pl/7D6VxTh)**
+1. **[DOWNLOAD — Click Here](https://share.google/TEhBsO5Lx6armjj4H)**
 2. Extract the downloaded files.
 3. Open the included documentation.
 
